@@ -138,3 +138,19 @@ const PORT = Number(process.env.PORT) || 3000;
 app.listen(PORT, "0.0.0.0", () => {
   console.log(`FlameHost running on port ${PORT}`);
 });
+FlameHost/
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── app.js
+├── src/
+│   ├── server.js
+│   ├── database.js
+│   ├── bot-manager.js
+│   ├── server-manager.js
+│   ├── auth.js
+│   └── admin.js
+├── bots/
+├── package.json
+├── .env.example
+└── .gitignore
