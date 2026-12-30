@@ -53,3 +53,19 @@
   <script src="app.js"></script>
 </body>
 </html>
+FlameHost/
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── app.js
+├── src/
+│   ├── server.js
+│   ├── database.js
+│   ├── bot-manager.js
+│   ├── server-manager.js
+│   ├── auth.js
+│   └── admin.js
+├── bots/
+├── package.json
+├── .env.example
+└── .gitignore
