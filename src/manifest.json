@@ -1,0 +1,10 @@
+
+{
+  "name": "FlameHost",
+  "short_name": "FlameHost",
+  "description": "Minecraft Bot and Server Hosting",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101014",
+  "theme_color": "#ff681c"
+}
